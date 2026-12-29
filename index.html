@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101323" />
+    <meta
+      name="description"
+      content="Welcome the new year beneath the stars at a magical Indian village celebration."
+    />
+    <title>Midnight in the Village — New Year 2027</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <main class="celebration" id="celebration">
+      <div class="scene-photo" aria-hidden="true"></div>
+      <div class="scene-wash" aria-hidden="true"></div>
+      <canvas id="celebration-canvas" aria-hidden="true"></canvas>
+
+      <header class="topbar">
+        <a class="brand" href="#celebration" aria-label="Midnight in the Village home">
+          <span class="brand-mark" aria-hidden="true">✳</span>
+          <span>MIDNIGHT <span class="brand-muted">IN THE VILLAGE</span></span>
+        </a>
+        <div class="topbar-right">
+          <span class="location"><span class="location-dot"></span> INDIA · IST</span>
+          <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false">
+            <span class="sound-icon" aria-hidden="true">♪</span>
+            <span id="sound-label">SOUND OFF</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="string-lights" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="eyebrow"><span></span> A LITTLE MAGIC, A LOT OF HEART <span></span></div>
+        <h1 id="hero-title">
+          <span class="title-line">HAPPY NEW YEAR</span>
+          <span class="year-line"><span class="year-rule"></span><span id="year-title">2027</span><span class="year-rule"></span></span>
+        </h1>
+        <p class="hero-copy">One village. A thousand lights. A whole new beginning.</p>
+
+        <div class="countdown" aria-label="Countdown to New Year in India">
+          <div class="countdown-unit"><span class="count-value" id="days">00</span><span class="count-label">DAYS</span></div>
+          <span class="count-separator">:</span>
+          <div class="countdown-unit"><span class="count-value" id="hours">00</span><span class="count-label">HOURS</span></div>
+          <span class="count-separator">:</span>
+          <div class="countdown-unit"><span class="count-value" id="minutes">00</span><span class="count-label">MINUTES</span></div>
+          <span class="count-separator">:</span>
+          <div class="countdown-unit"><span class="count-value" id="seconds">00</span><span class="count-label">SECONDS</span></div>
+        </div>
+
+        <button class="celebrate-button" id="celebrate-button" type="button">
+          <span class="button-spark" aria-hidden="true">✦</span>
+          <span>Celebrate now</span>
+          <span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+        <p class="button-note">BEST EXPERIENCED WITH THE SOUND ON</p>
+      </section>
+
+      <div class="horizon-note" aria-hidden="true">
+        <span class="horizon-line"></span>
+        <span>TONIGHT, WE CELEBRATE TOGETHER</span>
+        <span class="horizon-line"></span>
+      </div>
+
+      <div class="bottom-bar">
+        <span>GATHER CLOSE. DREAM BIG.</span>
+        <span class="bottom-center"><span class="tiny-star">✦</span> &nbsp; SEE YOU AT MIDNIGHT &nbsp; <span class="tiny-star">✦</span></span>
+        <span>01 JANUARY 2027</span>
+      </div>
+      <div class="welcome" id="welcome" aria-hidden="true">
+        <span class="welcome-spark">✦</span>
+        <span class="welcome-copy">The night is yours</span>
+      </div>
+      <div class="visually-hidden" id="countdown-announcement" aria-live="polite"></div>
+    </main>
+  </body>
+</html>
